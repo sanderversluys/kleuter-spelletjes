@@ -1,0 +1,15 @@
+# Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+
+# Generated project (can be regenerated with xcodegen)
+MiroSpel.xcodeproj/
+
+# Claude
+.claude/
+
+# macOS
+.DS_Store
